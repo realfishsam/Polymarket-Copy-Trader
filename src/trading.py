@@ -60,7 +60,7 @@ class TradingModule:
                 fee=1000
             )
             
-            print(f"Success! Order ID: {order.order_id}")
+            print(f"Success! Order ID: {order.id}")
             return order
 
         except Exception as e:
